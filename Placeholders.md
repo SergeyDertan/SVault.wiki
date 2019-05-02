@@ -1,8 +1,4 @@
-<<<<<<< HEAD
-SRegionProtector supports CreeperFace`s nukkit [PlaceholderAPI](https://github.com/Creeperface01/PlaceholderAPI-nukkit)
-=======
 SVault supports CreeperFace`s nukkit [PlaceholderAPI](https://github.com/Creeperface01/PlaceholderAPI-nukkit)
->>>>>>> origin/master
 
 SVault will automatically register placeholders if PlaceholderAPI installed
 
